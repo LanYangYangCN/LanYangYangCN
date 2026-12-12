@@ -14,8 +14,17 @@
 | [ctxretain](https://github.com/LanYangYangCN/ctxretain) | 上下文压缩保真度契约审计器：算出「这次压缩丢了什么、能不能救回来、是哪一次丢的、到底省没省钱」 |
 | [ctxproof](https://github.com/LanYangYangCN/ctxproof) | 上下文压缩保真度审计器：回答「这次压缩丢了什么、丢了会不会坏、怎么用最小代价补回来」 |
 | [quorum](https://github.com/LanYangYangCN/quorum) | 多投票者共识仲裁器：算出「多数票是不是被同源投票者堆出来的幻觉」 |
-| [promptregress](https://github.com/LanYangYangCN/promptregress) | 提示词回归测试门禁：统计显著才判退化，不依赖 LLM 当裁判 |
+| [promptregress](https://github.com/LanYangYangCN/promptregress) | 提示词回归测试门禁：统计显著才判退化；退化之后还判定「这是谁的锅」（环境漂移 / 提示词改动 / 证据不足） |
 | [replayguard](https://github.com/LanYangYangCN/replayguard) | 智能体轨迹回放保真性门禁：证明这次回放真的复现了原始运行，而不是编了一个故事 |
+
+### Agentic RL 方向（2026-12-12 新增）
+
+| 项目 | 一句话 |
+| --- | --- |
+| [labelbudget](https://github.com/LanYangYangCN/labelbudget) | 有限标注预算下的选点与停手：算清「还能标多少、标哪几条、什么时候该停」 |
+| [envelope](https://github.com/LanYangYangCN/envelope) | 同一指令多次采样的行为漂移包络：量出模型在哪些维度上不稳定 |
+| [vacuous](https://github.com/LanYangYangCN/vacuous) | 约束审计：哪条规则从来没起过作用，以及删了门禁到底会不会松 |
+| [quotasched](https://github.com/LanYangYangCN/quotasched) | 容量可行性诊断：排不下时卡在哪几条任务，给出证明而不只是结论 |
 
 ## 早期项目
 
